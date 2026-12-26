@@ -1,0 +1,32 @@
+
+{
+  "channel_name": "AI Shorts Factory",
+  "language": "es",
+  "duration_seconds": 60,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scenes": 6,
+  "topic": "historias de terror",
+  "style": "cinematico",
+  "voice": "es-ES-AlvaroNeural",
+  "voice_rate": "+5%",
+  "output_folder": "output",
+  "themes": [
+    "inteligencia artificial",
+    "Claude",
+    "automatizacion",
+    "historias de terror",
+    "historias divertidas",
+    "motivacion",
+    "pixel art",
+    "curiosidades"
+  ],
+  "styles": [
+    "realista",
+    "caricatura",
+    "pixel",
+    "cinematico",
+    "minimalista"
+  ]
+}
